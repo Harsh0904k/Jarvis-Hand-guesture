@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS Hand Link",
+  "description": "High-fidelity holographic hand tracking and spatial interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
